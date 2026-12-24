@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trioscan"
+version = "0.1.0"
+description = "Klinik trio VCF Mendel kalıtım modeli (de novo, AR, comp-het, X-linked) ve risk analiz aracı."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+trioscan = "trioscan:main"
+
+[tool.setuptools]
+py-modules = ["trioscan"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+addopts = "-v"

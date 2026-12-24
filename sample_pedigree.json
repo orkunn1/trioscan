@@ -1,0 +1,8 @@
+{
+  "proband": "PROBAND",
+  "mother": "MOTHER",
+  "father": "FATHER",
+  "proband_sex": "M",
+  "mother_affected": false,
+  "father_affected": false
+}
